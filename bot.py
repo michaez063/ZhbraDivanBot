@@ -4,7 +4,7 @@ from aiogram.types import Message
 from aiogram.filters import Command
 
 # ВСТАВЬ СВОЙ ТОКЕН ОТ BOTFATHER:
-TOKEN = "9034043815:AAFogZ6HpGKNtX00-vBpsXQVTWcrGMNSPOs"
+TOKEN = ""
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
